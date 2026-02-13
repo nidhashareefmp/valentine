@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  font-family: 'Georgia', 'Segoe UI', serif;
+  background: linear-gradient(135deg, #db6a72, #fadadd);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Floating hearts (soft & subtle) */
+.heart {
+  position: absolute;
+  color: rgba(255, 105, 180, 0.35);
+  font-size: 16px;
+  animation: float 8s linear infinite;
+}
+
+@keyframes float {
+  from {
+    transform: translateY(100vh) scale(0.8);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-10vh) scale(1.1);
+    opacity: 0;
+  }
+}
+
+/* Main card */
+.container {
+  background: #fffafc;
+  padding: 50px 60px;
+  border-radius: 28px;
+  text-align: center;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 1s ease;
+  z-index: 10;
+  max-width: 420px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Headings */
+h2 {
+  color: #d63384;
+  font-size: 34px;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+h3 {
+  color: #a61e4d;
+  font-weight: normal;
+  margin-bottom: 35px;
+}
+
+/* Buttons */
+.btn-group {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+button {
+  padding: 14px 38px;
+  font-size: 18px;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+/* YES button */
+#yes {
+  background: linear-gradient(135deg, #ff5c8a, #ff85a2);
+  color: white;
+  box-shadow: 0 10px 25px rgba(255, 92, 138, 0.45);
+}
+
+#yes:hover {
+  transform: scale(1.1);
+  box-shadow: 0 15px 30px rgba(255, 92, 138, 0.6);
+}
+
+/* NO button */
+#no {
+  background: #f1f3f5;
+  color: #495057;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* Happy page */
+.happy {
+  display: none;
+}
+
+.happy h1 {
+  color: #d63384;
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.happy img {
+  width: 230px;
+  margin: 20px 0;
+  animation: softBounce 1.5s infinite;
+}
+
+@keyframes softBounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.happy p {
+  font-size: 20px;
+  color: #a61e4d;
+  margin-top: 10px;
+}
